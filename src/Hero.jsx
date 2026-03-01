@@ -74,7 +74,7 @@ export default function Hero() {
             className="flex flex-wrap gap-4"
           >
             <a
-              href="https://github.com/"
+              href="https://github.com/ybn2001/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-5 py-2.5 bg-zinc-900 text-white rounded-lg hover:bg-zinc-800 transition border border-zinc-700"
@@ -90,7 +90,7 @@ export default function Hero() {
               <FaLinkedin /> LinkedIn
             </a>
             <a
-              href="mailto:yousuf@example.com"
+              href="mailto:yousufnazib888@gmail.com"
               className="flex items-center gap-2 px-5 py-2.5 bg-zinc-900 text-white rounded-lg hover:bg-zinc-800 transition border border-zinc-700"
             >
               <FaEnvelope /> Email

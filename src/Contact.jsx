@@ -7,14 +7,14 @@ export default function Contact() {
     {
       icon: <FaEnvelope />,
       label: "Email",
-      value: "yousuf.bin.nazib@email.com",
-      link: "mailto:yousuf.bin.nazib@email.com",
+      value: "yousufnazib888@gmail.com",
+      link: "mailto:yousufnazib888@gmail.com",
     },
     {
       icon: <FaPhone />,
       label: "Phone",
-      value: "+880 1XXX-XXXXXX",
-      link: "tel:+8801XXXXXXXXX",
+      value: "+880 1777199236",
+      link: "tel:+8801777199236",
     },
     {
       icon: <FaMapMarkerAlt />,
@@ -25,7 +25,7 @@ export default function Contact() {
   ];
 
   const socialLinks = [
-    { icon: <FaGithub />, name: "GitHub", url: "https://github.com/", color: "hover:text-gray-300" },
+    { icon: <FaGithub />, name: "GitHub", url: "https://github.com/ybn2001/", color: "hover:text-gray-300" },
     { icon: <FaLinkedin />, name: "LinkedIn", url: "https://linkedin.com/", color: "hover:text-blue-500" },
   ];
 
@@ -112,7 +112,7 @@ export default function Contact() {
                 </motion.a>
               ))}
               <motion.a
-                href="https://github.com/"
+                href="https://github.com/ybn2001/"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1 }}
